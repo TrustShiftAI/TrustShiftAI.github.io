@@ -7,6 +7,8 @@ categories:
 ---
 
 {% raw %}
+<img src="/images/posts/law-enforcement-device-seizure-response-guide/media/image1.png" style="width:100%;height:auto;" alt="An IT, security, and legal team preserves evidence after a laptop is seized, with remote wipe locked." />
+
 **Law Enforcement Device Seizure**
 
 **Response Guide for Technical Teams**
