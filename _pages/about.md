@@ -1,25 +1,35 @@
 ---
-layout: default
+layout: single
 permalink: /
 title: "TrustShift AI Blog"
-author_profile: true
+author_profile: false
 redirect_from:
   - /about/
   - /about.html
 ---
 
-<p style="text-align:center; margin: 0 0 2rem 0;">
-  <img src="/images/signalovernoise.png" alt="SignalOverNoise" style="max-width: 100%; height: auto;">
+<p style="text-align:center;">
+  <img src="/images/signalovernoise.png" alt="Signal Over Noise" style="width:100%; max-width:640px; height:auto;">
 </p>
 
-Welcome to the TrustShift AI Blog.
+<p style="text-align:center; font-size:1.2em;"><strong>The fundamentals hold. What the frameworks miss, experience teaches.</strong></p>
 
-This site covers:
+## Topics
 
-- Executive Leadership
-- Artificial Intelligence
-- Automation and Transformation
-- Project and Program Management
-- Risk and Compliance
-- Policy
-- Strategic Communication
+- [Executive Leadership](/leadership/)
+- [Artificial Intelligence](/artificial-intelligence/)
+- [Automation and Transformation](/automation-transformation/)
+- [Project and Program Management](/project-program-management/)
+- [Risk and Compliance](/risk-compliance/)
+- [Policy](/policy/)
+- [Strategic Communication](/strategic-communication/)
+
+## Latest articles
+
+<ul>
+{% for post in site.posts limit:8 %}
+  <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
+{% endfor %}
+</ul>
+
+[View all articles](/year-archive/)
