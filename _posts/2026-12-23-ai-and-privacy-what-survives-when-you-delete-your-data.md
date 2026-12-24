@@ -1,6 +1,7 @@
 ---
 layout: single
 title: "AI and Privacy: What Survives When You Delete Your Data"
+excerpt: "Why deleting data may not stop the decisions built on it."
 date: 2026-12-23
 categories:
   - artificial-intelligence

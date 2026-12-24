@@ -1,6 +1,7 @@
 ---
 layout: single
 title: "Controlling the Narrative: How Response Can Amplify Incident Damage"
+excerpt: "How incident communication can amplify the damage."
 date: 2026-12-23
 categories:
   - strategic-communication

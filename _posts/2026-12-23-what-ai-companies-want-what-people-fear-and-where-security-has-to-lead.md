@@ -1,6 +1,7 @@
 ---
 layout: single
 title: "What AI Companies Want, What People Fear, and Where Security Has to Lead: A Field Guide to Every Type of AI"
+excerpt: "A field guide to types of AI, what companies want, and what people fear."
 date: 2026-12-23
 categories:
   - artificial-intelligence

@@ -1,6 +1,7 @@
 ---
 layout: single
 title: "Your Consent Banner Is Not the Test: How to Prove What Your Ad Tags Actually Send"
+excerpt: "How to prove what your advertising tags actually send."
 date: 2026-12-23
 categories:
   - risk-compliance

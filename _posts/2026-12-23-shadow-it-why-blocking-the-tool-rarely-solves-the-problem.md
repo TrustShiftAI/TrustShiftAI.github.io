@@ -1,6 +1,7 @@
 ---
 layout: single
 title: "Shadow IT: Why Blocking the Tool Rarely Solves the Problem"
+excerpt: "Why blocking an unapproved tool rarely solves the underlying problem."
 date: 2026-12-23
 categories:
   - leadership

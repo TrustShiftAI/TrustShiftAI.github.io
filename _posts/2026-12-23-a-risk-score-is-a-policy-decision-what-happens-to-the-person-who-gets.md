@@ -1,6 +1,7 @@
 ---
 layout: single
 title: "A Risk Score Is a Policy Decision: What Happens to the Person Who Gets Flagged"
+excerpt: "What happens to people flagged by a model, and why a score is a policy choice."
 date: 2026-12-23
 categories:
   - policy

@@ -1,6 +1,7 @@
 ---
 layout: single
 title: "MCP in the Enterprise: What It Is, Why the Risk Is High Now, and How to Control It"
+excerpt: "What the Model Context Protocol is, why it carries risk, and how to control it."
 date: 2026-12-23
 categories:
   - artificial-intelligence

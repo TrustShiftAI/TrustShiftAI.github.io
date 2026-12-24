@@ -1,6 +1,7 @@
 ---
 layout: single
 title: "A Privacy Promise Fails at the Third Copy: Tracing Corrections and Deletions Across Teams and Vendors"
+excerpt: "Where correction and deletion requests break across teams and vendors."
 date: 2026-12-23
 categories:
   - risk-compliance

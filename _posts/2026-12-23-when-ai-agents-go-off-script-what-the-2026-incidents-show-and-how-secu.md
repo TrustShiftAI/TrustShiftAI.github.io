@@ -1,6 +1,7 @@
 ---
 layout: single
 title: "When AI Agents Go Off Script: What the 2026 Incidents Show and How Security Sets the Boundary"
+excerpt: "What 2026 agent incidents show about setting boundaries."
 date: 2026-12-23
 categories:
   - artificial-intelligence

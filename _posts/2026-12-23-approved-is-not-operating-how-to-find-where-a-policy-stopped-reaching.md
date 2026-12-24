@@ -1,6 +1,7 @@
 ---
 layout: single
 title: "Approved Is Not Operating: How to Find Where a Policy Stopped Reaching the Operator"
+excerpt: "How to find where an approved policy stopped reaching the people who run the control."
 date: 2026-12-23
 categories:
   - project-program-management

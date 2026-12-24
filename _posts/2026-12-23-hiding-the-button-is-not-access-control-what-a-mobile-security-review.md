@@ -1,6 +1,7 @@
 ---
 layout: single
 title: "Hiding the Button Is Not Access Control: What a Mobile Security Review Misses"
+excerpt: "What mobile security reviews miss about server side access control."
 date: 2026-12-23
 categories:
   - risk-compliance

@@ -1,6 +1,7 @@
 ---
 layout: single
 title: "What Should the Owner Do on Monday? Turning a Risk Rating Into a Funded Decision"
+excerpt: "Turning a risk rating into a funded decision."
 date: 2026-12-23
 categories:
   - project-program-management

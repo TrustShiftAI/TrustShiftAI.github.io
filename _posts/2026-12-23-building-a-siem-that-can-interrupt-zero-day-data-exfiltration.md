@@ -1,6 +1,7 @@
 ---
 layout: single
 title: "Building a SIEM That Can Interrupt Zero Day Data Exfiltration"
+excerpt: "Designing detection that can interrupt data exfiltration in time."
 date: 2026-12-23
 categories:
   - risk-compliance

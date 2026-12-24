@@ -1,6 +1,7 @@
 ---
 layout: single
 title: "AI Infrastructure: Power, Water, Chips, and Geopolitics, and Why Security Must Treat It as Critical Infrastructure"
+excerpt: "Power, water, chips, and geopolitics as security concerns for AI infrastructure."
 date: 2026-12-23
 categories:
   - artificial-intelligence

@@ -1,6 +1,7 @@
 ---
 layout: single
 title: "2026 AI Regulations and Frameworks: One Product, Several Legal Questions"
+excerpt: "How one AI product can raise several distinct legal questions."
 date: 2026-12-23
 categories:
   - policy

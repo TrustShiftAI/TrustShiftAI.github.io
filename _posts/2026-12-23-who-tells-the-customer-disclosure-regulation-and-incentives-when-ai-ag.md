@@ -1,6 +1,7 @@
 ---
 layout: single
 title: "Who Tells the Customer: Disclosure, Regulation, and Incentives When AI Agents Go Off Script"
+excerpt: "Disclosure, regulation, and incentives when AI agents go off script."
 date: 2026-12-23
 categories:
   - policy

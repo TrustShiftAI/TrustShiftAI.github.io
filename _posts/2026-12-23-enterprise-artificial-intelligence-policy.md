@@ -1,6 +1,7 @@
 ---
 layout: single
 title: "Enterprise Artificial Intelligence Policy"
+excerpt: "A model policy for AI that an organization acquires, builds, or uses."
 date: 2026-12-23
 categories:
   - policy

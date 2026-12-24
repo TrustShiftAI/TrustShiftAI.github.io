@@ -1,6 +1,7 @@
 ---
 layout: single
 title: "Law Enforcement Device Seizure Response Guide for Technical Teams"
+excerpt: "How technical teams preserve, document, and escalate when devices are seized."
 date: 2026-12-23
 categories:
   - risk-compliance

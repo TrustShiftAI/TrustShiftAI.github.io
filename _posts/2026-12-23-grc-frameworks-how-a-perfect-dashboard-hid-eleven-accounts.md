@@ -1,6 +1,7 @@
 ---
 layout: single
 title: "GRC Frameworks: How a Perfect Dashboard Hid Eleven Accounts"
+excerpt: "How a passing access review missed eleven administrator accounts."
 date: 2026-12-23
 categories:
   - risk-compliance

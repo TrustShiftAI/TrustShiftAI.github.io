@@ -1,6 +1,7 @@
 ---
 layout: single
 title: "Privacy Risk Assessment and Data Protection Worksheet"
+excerpt: "A worksheet for assessing privacy risk and data protection."
 date: 2026-12-23
 categories:
   - risk-compliance

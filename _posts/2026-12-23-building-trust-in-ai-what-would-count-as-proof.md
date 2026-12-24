@@ -1,6 +1,7 @@
 ---
 layout: single
 title: "Building Trust in AI: What Would Count as Proof?"
+excerpt: "What evidence would show that an AI assistant can be trusted."
 date: 2026-12-23
 categories:
   - artificial-intelligence

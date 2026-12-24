@@ -1,6 +1,7 @@
 ---
 layout: single
 title: "Who Really Owns a Cybersecurity Incident?"
+excerpt: "Setting incident decision rights before the bridge call."
 date: 2026-12-23
 categories:
   - leadership

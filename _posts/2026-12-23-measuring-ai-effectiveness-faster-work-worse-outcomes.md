@@ -1,6 +1,7 @@
 ---
 layout: single
 title: "Measuring AI Effectiveness: Faster Work, Worse Outcomes?"
+excerpt: "Why faster work with AI can hide worse outcomes."
 date: 2026-12-23
 categories:
   - artificial-intelligence

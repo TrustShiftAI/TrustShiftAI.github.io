@@ -1,6 +1,7 @@
 ---
 layout: single
 title: "Who Can Stop the AI?"
+excerpt: "Why an AI release needs a named person with the power to stop it."
 date: 2026-12-23
 categories:
   - leadership

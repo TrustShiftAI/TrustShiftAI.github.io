@@ -1,24 +1,25 @@
 main:
-  - title: "Executive Leadership"
+  - title: "Blog"
+    url: /year-archive/
+
+  - title: "Leadership"
     url: /leadership/
 
-  - title: "Artificial Intelligence"
+  - title: "AI"
     url: /artificial-intelligence/
 
-  - title: "Automation & Transformation"
+  - title: "Automation"
     url: /automation-transformation/
 
-  - title: "Project & Program Management"
+  - title: "Programs"
     url: /project-program-management/
 
-  - title: "Risk & Compliance"
+  - title: "Risk"
     url: /risk-compliance/
 
   - title: "Policy"
     url: /policy/
 
-  - title: "Strategic Communication"
+  - title: "Communication"
     url: /strategic-communication/
 
-  - title: "Blog"
-    url: /year-archive/

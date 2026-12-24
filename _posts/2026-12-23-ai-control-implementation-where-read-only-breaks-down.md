@@ -1,6 +1,7 @@
 ---
 layout: single
 title: "AI Control Implementation: Where “Read Only” Breaks Down"
+excerpt: "Why a read only AI assistant may still be able to change records."
 date: 2026-12-23
 categories:
   - automation-transformation

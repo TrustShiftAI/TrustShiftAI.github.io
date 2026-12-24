@@ -1,6 +1,7 @@
 ---
 layout: single
 title: "The True Cost of a Security Incident: Count What the Outage Changed"
+excerpt: "Estimating what an outage actually changed."
 date: 2026-12-23
 categories:
   - strategic-communication

@@ -1,6 +1,7 @@
 ---
 layout: single
 title: "The Risk Appetite Statement Nobody Reads"
+excerpt: "Writing a risk appetite statement that helps executives decide."
 date: 2026-12-23
 categories:
   - leadership

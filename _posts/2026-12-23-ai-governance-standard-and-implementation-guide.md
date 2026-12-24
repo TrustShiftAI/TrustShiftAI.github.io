@@ -1,6 +1,7 @@
 ---
 layout: single
 title: "AI Governance Standard and Implementation Guide"
+excerpt: "Twelve gates for bounding, verifying, releasing, operating, and retiring AI uses."
 date: 2026-12-23
 categories:
   - policy
