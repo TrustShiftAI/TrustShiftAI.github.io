@@ -1,4 +1,6 @@
 ---
+layout: archive
+author_profile: true
 title: "Project & Program Management"
 permalink: /project-program-management/
 ---

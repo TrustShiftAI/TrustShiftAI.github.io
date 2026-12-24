@@ -1,4 +1,6 @@
 ---
+layout: archive
+author_profile: true
 title: "Strategic Communication"
 permalink: /strategic-communication/
 ---

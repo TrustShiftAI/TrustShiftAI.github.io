@@ -1,4 +1,6 @@
 ---
+layout: archive
+author_profile: true
 title: "Risk & Compliance"
 permalink: /risk-compliance/
 ---

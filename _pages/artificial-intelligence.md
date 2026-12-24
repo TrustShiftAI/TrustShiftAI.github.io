@@ -1,4 +1,6 @@
 ---
+layout: archive
+author_profile: true
 title: "Artificial Intelligence"
 permalink: /artificial-intelligence/
 ---
