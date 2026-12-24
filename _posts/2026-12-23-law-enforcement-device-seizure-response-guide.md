@@ -15,7 +15,6 @@ categories:
 
 *A Comprehensive Guide for IT Teams \| U.S. Framework with International Applicability*
 
-Version 2.1 \| June 2026
 
 | **Legal Notice**                                                                                                                                                                                                                                                                                                                                           |
 |------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -1342,7 +1341,7 @@ Verified By: \[Name\]
 |-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | The Actions That Destroy Careers Never do these regardless of urgency or pressure: - Remote wipe devices after receiving notice - Destroy encryption keys to block access - Delete or alter logs after legal process arrives - Search employee content without counsel authorization - Communicate with law enforcement without counsel approval - Restore seized device backups to replacement devices - Make independent legal decisions about Fifth Amendment rights - Trigger emergency lockouts when law enforcement arrives These actions transform lawful responses into obstruction investigations. They have ended careers and resulted in criminal charges. |
 
-*Version 2.1 \| June 2026 \| Not legal advice. Consult qualified legal counsel for all legal process responses.*
+*This guide is not legal advice. Consult qualified legal counsel before responding to any legal process.*
 
 # 15. The Stored Communications Act and CLOUD Act
 
@@ -1586,7 +1585,7 @@ This requires precise scoping of holds. Overly broad holds that capture all data
 
 # Appendix F: Comprehensive Case Law Index
 
-This index contains every case referenced in the Guide and supplemental sections, plus additional cases directly relevant to IT teams managing law enforcement responses. Each entry is verified against public court records or reporter services. Summaries are operational orientations only, not legal analysis. Verify each citation before relying on it in any legal context.
+This index contains every case referenced in this guide, plus additional cases directly relevant to IT teams managing law enforcement responses. Each entry is verified against public court records or reporter services. Summaries are operational orientations only, not legal analysis. Verify each citation before relying on it in any legal context.
 
 | Currency warning: This field is moving faster than any other area of digital privacy law. The biometric unlock circuit split, the CLOUD Act, and state court divergences all post-date the original 2020 to 2022 landscape. Cases decided after June 2026 may alter positions stated here. |
 |--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -1862,6 +1861,6 @@ This field moves faster than any other area of IT security law. The following pr
 | **Annually**  | Full review of this document against: (1) any SCOTUS decision on biometric unlock; (2) any new circuit court split; (3) any new state privacy laws enacted; (4) any HIPAA rule changes. Gibson Dunn annual review is a useful trigger. |
 | **Triggered** | Immediately upon any new decision on biometric unlock, password compulsion, or CLOUD Act. Arnold & Porter and CDT publish same-week analysis of major decisions.                                                                       |
 
-*This supplemental volume is part of the Law Enforcement Device Seizure Response Guide v2.1 \| June 2026 \| Not legal advice. Consult qualified legal counsel for all legal process responses.*
+*The information in this guide is general and does not constitute legal advice. Consult qualified legal counsel before responding to any legal process.*
 
 {% endraw %}
